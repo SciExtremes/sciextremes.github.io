@@ -97,14 +97,14 @@ stages:
     detail:
       en: Fire spread and growth
       zh: 野火蔓延与增长
-    paper_id: ''
+    paper_id: 20261102_Yin_CEE
   - label:
       en: Energy
       zh: 辐射活动
     detail:
       en: Fire radiative activity
       zh: 辐射活动代理指标
-    paper_id: 20260723_Yin_CEE
+    paper_id: 20261102_Yin_CEE
   sq_ids:
   - sq2
 - id: impacts
@@ -128,7 +128,7 @@ stages:
     detail:
       en: People, ecosystems and infrastructure
       zh: 人群、生态系统与基础设施
-    paper_id: ''
+    paper_id: 20261102_Yin_CEE
   - label:
       en: Preparedness
       zh: 灾害应对

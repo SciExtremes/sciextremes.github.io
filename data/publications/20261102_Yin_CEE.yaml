@@ -1,0 +1,34 @@
+id: 20261102_Yin_CEE
+title: Energetically extreme fires drive disastrous societal impacts
+authors:
+- Cong Yin
+- John T. Abatzoglou
+- Calum X. Cunningham
+- Matthew W. Jones
+- Mojtaba Sadegh
+type: article
+status: published
+journal: Communications Earth & Environment
+date: '2026-11-02'
+doi: 10.1038/s43247-026-04217-0
+image: publications/20261102_Yin_CEE.png
+display:
+  visible: true
+  featured: true
+  home: true
+  order: 15
+  image: true
+  media: false
+  attention: true
+year: 2026
+links:
+- label: PDF
+  url: https://www.nature.com/articles/s43247-026-04217-0_reference.pdf
+- label: Code
+  url: https://github.com/SciExtremes/extreme-fires
+date_precision: day
+image_fit: contain
+paper_ids: []
+image_alt:
+  en: World map of wildfire disasters from 2002 to 2025 with regional donut charts of extreme fire types, and three scatterplots ranking disaster-linked fires by size, speed and energy percentiles
+  zh: 2002—2025年全球野火灾害分布图，附各大洲极端火灾类型环形图，以及按规模、速度和能量百分位排列灾害关联火灾的三幅散点图

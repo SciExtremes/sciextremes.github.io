@@ -45,18 +45,21 @@
       different regions and ecosystems.
     - I link climate records with satellite observations and individual fire events, combining event-based
       analyses, spatial comparisons, and statistical modeling. Published studies show how persistent fire
-      weather waves and heatwaves relate to wildfire activity. These findings establish a foundation for
-      examining how the timing and duration of fire-favorable conditions interact with local environmental
-      context, and for treating persistence, synchronicity, and fire behavior as complementary dimensions.
-    - My next steps are to develop multidimensional approaches to characterizing extreme wildfire behavior
-      and to investigate its environmental drivers using Earth observations and explainable modeling.
-      The goal is to better understand differences in fire size, spread speed, and radiative activity,
-      while evaluating how robust these relationships are across regions and ecosystems.
+      weather waves and heatwaves relate to wildfire activity, and characterize extreme fires globally
+      by their size, spread speed, and radiative energy. The share of burned area from energetically extreme
+      fires has increased in temperate conifer and boreal forests but declined in tropical and subtropical
+      grasslands, savannas, and shrublands. In forests, more than half of these fires occurred under extreme
+      fire weather.
+    - My next steps are to investigate the environmental drivers of extreme fire size, spread speed, and
+      radiative energy using Earth observations and explainable modeling, including the roles of fire
+      weather, fuels, and land use. The goal is to explain why these dimensions diverge across fires and
+      ecosystems, and to evaluate how robust these relationships are across regions.
     zh:
     - 极端火险天气对野火活动的影响随可燃物、点火和景观条件而变化。理解这些差异，有助于解释为何部分野火表现出异常规模、快速蔓延或强烈辐射活动。我的研究旨在识别促成极端野火的条件，解释环境驱动因素如何影响不同区域与生态系统中的野火发生、增长和行为。
-    - 我连接气候记录、卫星观测与单次野火事件，综合开展基于事件的分析、空间比较和统计建模。已发表研究阐明了持续火险天气波、热浪与野火活动之间的联系，为探索有利火灾条件的出现时间和持续时长如何与局地环境共同作用提供了基础，并将持续性、同步性与野火行为作为互补的研究维度。
-    - 下一步将发展极端野火行为的多维表征方法，结合地球观测与可解释建模研究其环境驱动机制，进一步理解野火规模、蔓延速度和辐射活动的差异，并评估相关关系在不同区域与生态系统中的稳健性。
+    - 我连接气候记录、卫星观测与单次野火事件，综合开展基于事件的分析、空间比较和统计建模。已发表研究阐明了持续火险天气波、热浪与野火活动之间的联系，并从规模、蔓延速度和辐射能量三个维度刻画了全球极端野火。能量极端火灾占过火面积的比例在温带针叶林和北方森林中上升，在热带与亚热带草地、稀树草原和灌丛中下降；森林中半数以上的此类火灾发生在极端火险天气下。
+    - 下一步将结合地球观测与可解释建模，研究极端野火规模、蔓延速度和辐射能量的环境驱动机制，包括火险天气、可燃物与土地利用的作用，解释这些维度在不同火灾与生态系统之间为何出现差异，并评估相关关系在不同区域的稳健性。
   paper_ids:
+  - 20261102_Yin_CEE
   - 20260723_Yin_CEE
   - 20260617_Kalashnikov_SA
   data_ids: []
@@ -72,19 +75,21 @@
       and societal exposure, and to identify which conditions make extreme fires especially consequential.
     - I combine geospatial fire and climate information with exposure data, using event-based analysis,
       statistical methods, and data-driven approaches to investigate these relationships. Published work
-      on synchronous fire weather links concurrent conditions with fire activity and smoke-related air
-      pollution, and highlights their implications for coordination and shared firefighting resources.
-      This provides a basis for examining how hazards operating across regions translate into environmental
-      and societal pressures.
-    - The next stage extends toward wildfire disaster risk, differences in population and infrastructure
-      exposure, and approaches to anticipating future conditions. I plan to assess environmental drivers
+      links individual fires with recorded wildfire disasters and shows that peak fire energy most clearly
+      distinguishes disaster-linked fires, while population and powerline exposure to energetically extreme
+      fires is concentrated in the Global South. Work on synchronous fire weather links concurrent conditions
+      with fire activity and smoke-related air pollution, with implications for coordination and shared
+      firefighting resources.
+    - Building on these results, I plan to develop approaches for anticipating extreme fire behavior and
+      disaster risk, especially where impact records are scarce. I will assess environmental drivers
       and potential changes under future climates through explainable modeling, with attention to validation
       and uncertainty. The long-term goal is to provide scientific evidence that can inform risk assessment
-      and preparedness.
+      and preparedness, particularly in regions with limited response resources.
     zh:
     - 野火影响的严重程度取决于火灾行为，以及受影响的人群、生态系统与基础设施。理解这些因素的共同作用，有助于解释灾害风险的空间差异并支持灾害应对。我的研究旨在连接野火物理极端性、环境后果与社会暴露，识别使极端野火产生严重影响的关键条件。
-    - 我整合野火、气候与暴露的地理空间信息，运用基于事件的分析、统计及数据驱动方法研究相关联系。已发表的火险天气同步性研究揭示了同期条件与火灾活动、烟雾相关空气污染之间的联系，并讨论其对跨区域协调和共享灭火资源的影响，为研究区域间灾害压力提供了依据。
-    - 下一步将拓展至野火灾害风险、人口和基础设施暴露差异及未来风险预判，结合可解释建模评估环境驱动因素与未来气候下的潜在变化，并重视模型验证和不确定性，逐步为风险评估与灾害应对提供科学依据。
+    - 我整合野火、气候与暴露的地理空间信息，运用基于事件的分析、统计及数据驱动方法研究相关联系。已发表研究将单场火灾与已记录的野火灾害相关联，发现峰值火能量最能区分造成灾害的火灾，而能量极端火灾的人口和输电线暴露主要集中在全球南方。火险天气同步性研究揭示了同期条件与火灾活动、烟雾相关空气污染之间的联系，并讨论其对跨区域协调和共享灭火资源的影响。
+    - 下一步将在此基础上发展极端野火行为与灾害风险的预判方法，尤其关注灾害记录匮乏的地区；结合可解释建模评估环境驱动因素与未来气候下的潜在变化，并重视模型验证和不确定性，为风险评估与灾害应对提供科学依据，特别是应对资源有限的地区。
   paper_ids:
+  - 20261102_Yin_CEE
   - 20260218_Yin_SA
   data_ids: []
