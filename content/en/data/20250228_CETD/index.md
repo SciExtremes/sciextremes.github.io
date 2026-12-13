@@ -8,7 +8,7 @@ image_caption: Tool interface
 
 ## What it provides
 
-CETD detects and visualises compound climate events and measures their frequency, duration and severity. It supports multivariate, sequential and spatially concurrent event definitions rather than treating every extreme as an isolated hazard.
+CETD detects and visualises compound climate events and measures their frequency, duration and severity. It supports multivariate, sequential and spatially concurrent event definitions, so extremes need not be treated as isolated hazards.
 
 ## Inputs and applications
 
@@ -16,8 +16,8 @@ The framework works with observations, reanalysis and climate-model simulations.
 
 ## Workflow
 
-Prepare the input variables, select event thresholds and duration criteria, detect events, and inspect the resulting statistics and maps. Definitions should be selected for the research question and reported alongside the results.
+A typical workflow is to prepare the input variables, set event thresholds and duration criteria, detect events, and examine the resulting statistics and maps. Event definitions should suit the research question and be reported with the results.
 
 ## Access and citation
 
-The Figshare archive contains the toolbox and accompanying datasets. Consult the archive for release information and the Scientific Data paper for methods and evaluation. Cite the release used as well as the associated paper.
+The Figshare archive contains the toolbox and accompanying datasets, with release information. Methods and evaluation are described in the Scientific Data paper. Please cite both the release used and the associated paper.

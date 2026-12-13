@@ -1,4 +1,4 @@
 ---
 title: Research
-description: Connecting climate, fire and data
+description: Research at the intersection of climate, fire and data
 ---

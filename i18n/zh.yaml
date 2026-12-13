@@ -73,7 +73,7 @@ featured:
 highlights:
   other: 亮点
 exploreResearch:
-  other: 探索研究
+  other: 了解研究
 readPaper:
   other: 阅读论文
 Email:
@@ -125,7 +125,7 @@ ResearchGate:
 representativeWork:
   other: 代表性成果
 researchQuestionsIntro:
-  other: 三个相互联系的科学问题构成我的研究主线：从气候极端事件，到野火行为，再到社会影响与风险。
+  other: 我的研究围绕三个相互关联的科学问题展开，从气候极端事件到野火行为，再到社会影响与风险。
 relatedQuestions:
   other: 相关科学问题
 questionSignificanceObjectives:
@@ -154,15 +154,15 @@ publicationType_conference:
 publicationType_preprint:
   other: 预印本
 publicationType_chapter:
-  other: 书章
+  other: 图书章节
 publicationType_report:
   other: 报告
 publicationStatus_online_first:
-  other: 在线发表
+  other: 在线优先出版
 publicationStatus_accepted:
   other: 已接收
 equalContribution:
-  other: 共同贡献
+  other: 同等贡献
 correspondingAuthor:
   other: 通讯作者
 relatedVersions:

@@ -5,6 +5,6 @@ description: Open data and tools for climate and fire research
 
 ## Using these resources
 
-Start with the archived files and documentation. Consult the related paper for event definitions, methods, evaluation and the coverage of each release.
+Each resource is archived with documentation. Event definitions, methods, evaluation and the coverage of each release are described in the associated paper.
 
-When using a resource, cite both the dataset release and its associated publication. The access links point to the original Figshare or Zenodo archive.
+Please cite both the dataset release and the associated paper. Access links go to the original Figshare or Zenodo archives.

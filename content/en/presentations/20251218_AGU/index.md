@@ -11,4 +11,4 @@ The poster examines persistent extreme fire weather and its links to wildfire ac
 
 ## Materials
 
-The conference poster is available above. The related publication below presents the subsequent published analysis.
+The poster is available above; the full analysis was later published in the paper listed below.

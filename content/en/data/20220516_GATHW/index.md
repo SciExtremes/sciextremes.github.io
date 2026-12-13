@@ -12,12 +12,12 @@ The public archive contains global daily apparent temperature and heatwave recor
 
 ## Toolbox
 
-GATHW supports three apparent-temperature methods and spatial resolutions of 0.25°, 0.5° and 1°. Its interface allows users to choose dates, methods, units and spatial extent before inspecting or exporting results.
+GATHW supports three apparent-temperature methods and spatial resolutions of 0.25°, 0.5° and 1°. Users can select dates, methods, units and spatial extent in the interface, then view or export the results.
 
 ## Release scope
 
-The paper describes a near-real-time workflow, while the linked archive is the published 2006–2020 release. The archive should not be interpreted as a continuously updated observational service.
+The paper describes a near-real-time workflow; the linked archive is the published 2006–2020 release and is not a continuously updated service.
 
 ## Access and citation
 
-Download the archived files from Zenodo and consult the Geoscience Data Journal paper for methods and evaluation. Cite the data release and the associated publication.
+The archived files can be downloaded from Zenodo; methods and evaluation are described in the Geoscience Data Journal paper. Please cite both the data release and the associated paper.

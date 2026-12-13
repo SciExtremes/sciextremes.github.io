@@ -7,8 +7,8 @@ summary: A lightning talk on concurrent extreme fire weather and shared firefigh
 
 ## Focus
 
-A lightning talk introducing increasing spatial synchronicity of extreme fire weather and its implications for shared firefighting resources.
+This lightning talk introduced the increasing spatial synchronicity of extreme fire weather and its implications for sharing firefighting resources.
 
 ## Materials
 
-Slides are available above; the related paper documents the published results.
+Slides are available above. The published results are in the related paper.

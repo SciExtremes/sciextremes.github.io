@@ -13,6 +13,6 @@ Our Communications Earth & Environment paper examines fire weather waves: persis
 
 In forested ecoregions, these episodes account for only 4% of days but coincide with 26% of burned area and nearly half of the top 1% most energetic fires. Forest fires show a stronger and more persistent response than grassland and shrubland fires.
 
-## Why it matters
+## Implications
 
-The findings connect the duration of extreme weather with wildfire activity. They support considering persistence in early warning and preparedness, alongside the severity of individual days. The paper and open published-version PDF are linked below.
+Fire activity depends not only on how severe individual days are but also on how long extreme fire weather lasts. Early warning and preparedness could take this persistence into account. The paper and the freely available published PDF are linked below.
