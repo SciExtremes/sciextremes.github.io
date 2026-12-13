@@ -1,0 +1,42 @@
+id: 20261207_He_NC
+title: Sub-seasonal wet-dry transitions mark global wildfire hotspots
+authors:
+- Kunlong He
+- Dongmei Zhao
+- Xiaohong Chen
+- John T. Abatzoglou
+- Chunyu Dong
+- Amir AghaKouchak
+- Chong-Yu Xu
+- Qiuhua Liang
+- Huili Chen
+- Xuezhi Tan
+- Luca Brocca
+- Jun Xia
+- Cong Yin
+- Vijay P. Singh
+- Glen MacDonald
+type: article
+status: published
+journal: Nature Communications
+date: '2026-12-07'
+doi: 10.1038/s41467-026-80375-1
+display:
+  visible: true
+  featured: false
+  home: false
+  order: 0
+  image: true
+  media: true
+  attention: true
+year: 2026
+links:
+- label: PDF
+  url: https://www.nature.com/articles/s41467-026-80375-1_reference.pdf
+date_precision: day
+image: publications/20261207_He_NC.jpg
+image_fit: contain
+paper_ids: []
+image_alt:
+  en: Illustration of how a wet period followed by drought raises wildfire risk, above a world map of the link strength between wet-dry transitions and burned area
+  zh: 湿润期后转入干旱如何提升野火风险的示意图，以及干湿转换与过火面积关联强度的全球分布图

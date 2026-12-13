@@ -1,0 +1,22 @@
+id: 20261208_AGU
+date: '2026-12-08'
+event: AGU 2026
+event_url: https://studio.m-anage.com/agu/agu26/meetingapp.cgi/Paper/2073159
+location: Moscone Center, San Francisco, United States
+kind: poster
+paper_ids: []
+links:
+- label: posterPDF
+  url: /uploads/20261208_AGU.pdf
+image: presentations/20261208_AGU.png
+image_fit: contain
+display:
+  visible: true
+  featured: false
+  home: false
+  order: 0
+  image: true
+date_precision: day
+image_alt:
+  en: Four world maps comparing observed and predicted extreme fires with rapid spread and high radiative power
+  zh: 快速蔓延与高辐射功率两类极端火灾的观测与预测全球分布对比图
