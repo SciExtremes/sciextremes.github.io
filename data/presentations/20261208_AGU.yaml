@@ -1,0 +1,20 @@
+id: 20261208_AGU
+date: '2026-12-08'
+event: AGU 2026
+event_url: https://studio.m-anage.com/agu/agu26/meetingapp.cgi/Paper/2073159
+location: Moscone Center, San Francisco, United States
+kind: poster
+paper_ids: []
+links: []
+image: ''
+image_fit: cover
+display:
+  visible: true
+  featured: false
+  home: false
+  order: 0
+  image: false
+date_precision: day
+image_alt:
+  en: ''
+  zh: ''
