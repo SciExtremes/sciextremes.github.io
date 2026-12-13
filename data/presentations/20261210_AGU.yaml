@@ -8,8 +8,8 @@ paper_ids: []
 links:
 - label: slidesPDF
   url: /uploads/20261210_AGU.pdf
-image: presentations/20261210_AGU.png
-image_fit: contain
+image: presentations/20261210_AGU.jpg
+image_fit: cover
 display:
   visible: true
   featured: false
@@ -18,5 +18,5 @@ display:
   image: true
 date_precision: day
 image_alt:
-  en: Three world maps of geopotential height, vapor pressure deficit and soil moisture anomalies during the 2023 concurrent heat extremes
-  zh: 2023年并发高温极端事件期间位势高度、饱和水汽压差和土壤湿度异常的三幅全球分布图
+  en: Cong Yin presenting at the podium beside the title slide of the AGU 2026 talk
+  zh: 殷聪在AGU 2026会场讲台上作报告，屏幕显示报告标题页
