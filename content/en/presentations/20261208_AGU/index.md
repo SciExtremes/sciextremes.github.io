@@ -10,4 +10,4 @@ The poster presents an explainable XGBoost framework that predicts global daily 
 
 ## Materials
 
-The conference abstract is linked on this page.
+The conference poster is available above, and the abstract is linked on this page.

@@ -5,16 +5,18 @@ event_url: https://studio.m-anage.com/agu/agu26/meetingapp.cgi/Paper/2073457
 location: Moscone Center, San Francisco, United States
 kind: oral
 paper_ids: []
-links: []
-image: ''
-image_fit: cover
+links:
+- label: slidesPDF
+  url: /uploads/20261210_AGU.pdf
+image: presentations/20261210_AGU.png
+image_fit: contain
 display:
   visible: true
   featured: false
   home: false
   order: 0
-  image: false
+  image: true
 date_precision: day
 image_alt:
-  en: ''
-  zh: ''
+  en: Three world maps of geopotential height, vapor pressure deficit and soil moisture anomalies during the 2023 concurrent heat extremes
+  zh: 2023年并发高温极端事件期间位势高度、饱和水汽压差和土壤湿度异常的三幅全球分布图

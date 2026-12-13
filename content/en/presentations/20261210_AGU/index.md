@@ -10,4 +10,4 @@ The talk examines concurrent heat extremes, whose frequency has increased signif
 
 ## Materials
 
-The conference abstract is linked on this page.
+The slides are available above, and the conference abstract is linked on this page.

@@ -7,7 +7,7 @@ Climate change is expected to intensify sub-seasonal wet–dry transitions (WDTs
 
 ## Key findings
 
-The links span Africa and South America, where shorter transitions dominate, as well as North America, Asia and Oceania, where transitions are longer. During 2001–2021, burned area and WDT intensity, duration and transition time showed spatially coherent positive trends, with trend-derived changes in intensity and transition time reaching 35.2% and 34.3% of their period means. Increases in burned area were concentrated in southeastern South America, eastern Southern Africa, central Southeast Asia and northern Australia, and were larger in shrublands, savannas and grasslands than in forests or croplands.
+The links span Africa and South America, where shorter transitions dominate, as well as North America, Asia and Oceania, where transitions are longer. During 2001–2021, burned area and WDT intensity, duration and transition time showed spatially coherent positive trends, with trend-derived changes in intensity and transition time reaching 35.2% and 34.3% of their period means. Increases in burned area were concentrated in southeastern South America, eastern Southern Africa, Central Africa, Southeast Asia and northern Australia, and were larger in shrublands, savannas and grasslands than in forests or croplands.
 
 ## Exposure and implications
 
