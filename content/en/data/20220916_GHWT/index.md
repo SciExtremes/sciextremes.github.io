@@ -8,16 +8,16 @@ image_caption: Tool interface
 
 ## Data and methods
 
-GHWT combines historical climate data from CRU-JRA, ERA5 and GLDAS with GFDL-ESM4 projections under three SSP scenarios. The study constructs global heatwave records for 1971–2100.
+GHWT combines historical climate data from CRU-JRA, ERA5 and GLDAS with GFDL-ESM4 projections under three SSP scenarios to construct global heatwave records for 1971–2100.
 
 ## Event definitions
 
-Absolute and percentile temperature thresholds are combined with duration criteria. The Python source supports user-defined thresholds, allowing event definitions to be matched to a particular application.
+Heatwaves are defined by absolute and percentile temperature thresholds combined with duration criteria. The Python source code accepts user-defined thresholds, so definitions can be adapted to a given application.
 
 ## Interpreting the coverage
 
-The record combines historical analysis and future projections. Future years represent scenario-dependent simulations rather than observations; the related paper documents the sources, definitions and evaluation.
+The record includes both historical analysis and future projections. Future years are scenario-dependent simulations, not observations. Sources, definitions and evaluation are documented in the related paper.
 
 ## Access and citation
 
-The versioned Figshare archive provides data and source files. Report the dataset version and heatwave definition used, and cite the associated Climate Risk Management paper.
+Data and source files are available from the versioned Figshare archive. Please report the dataset version and heatwave definition used, and cite the associated Climate Risk Management paper.

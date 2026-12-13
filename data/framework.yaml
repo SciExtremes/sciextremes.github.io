@@ -4,14 +4,8 @@ title:
   en: Research Framework
   zh: 研究框架
 description:
-  en: Climate change and natural variability influence the intensity, persistence, and synchronicity of
-    extreme conditions. Their effects on wildfire activity depend on fuels, ignitions, and landscape context,
-    while environmental and societal consequences also reflect exposure and vulnerability. The framework
-    links these processes with three scientific questions, from the development of climate extremes to
-    extreme wildfire behavior and future risks. Earth observations, climate analysis, and data-driven
-    methods provide a shared foundation for observing events, investigating their mechanisms, and assessing
-    risk. These connections guide both my published research and the directions I am developing.
-  zh: 气候变化与自然变率影响极端条件的强度、持续性和同步性，其对野火活动的作用受到可燃物、点火与景观条件的共同调节；野火的环境和社会后果还取决于暴露与脆弱性。这一框架通过三个科学问题，将气候极端事件的形成、极端野火行为及其影响与未来风险连接起来。地球观测、气候分析和数据驱动方法贯穿事件观测、机制解释与风险评估，为已发表研究和下一步工作提供共同基础。
+  en: Climate change and natural variability affect the intensity, persistence, and synchronicity of extreme conditions. How these conditions translate into wildfire activity depends on fuels, ignitions, and landscape context, and the environmental and societal consequences of fire also depend on exposure and vulnerability. The framework organizes these processes around three scientific questions, from the development of climate extremes to extreme wildfire behavior and future risk. Earth observations, climate analysis, and data-driven methods support all three, from observing events to explaining mechanisms and assessing risk.
+  zh: 气候变化与自然变率影响极端条件的强度、持续性和同步性；这些条件对野火活动的作用受可燃物、点火源和景观条件调节，野火造成的环境与社会后果还取决于暴露度和脆弱性。本框架围绕三个科学问题组织上述过程，涵盖气候极端事件的形成、极端野火行为及其影响与未来风险。地球观测、气候分析和数据驱动方法贯穿事件观测、机制解释与风险评估各环节，是已发表研究和后续工作的共同基础。
 context:
   en: Hydroclimatic controls
   zh: 水文气候调控
@@ -40,7 +34,7 @@ stages:
       zh: 复合极端事件
     detail:
       en: Heat, drought and concurrent events
-      zh: 高温、干旱与同期事件
+      zh: 高温、干旱与并发事件
     paper_id: 20250228_Yin_SD
   sq_ids:
   - sq1
@@ -50,7 +44,7 @@ stages:
     zh: 极端火险天气
   relation:
     en: Shapes
-    zh: 塑造
+    zh: 驱动
   terms:
   - label:
       en: Intensity
@@ -71,7 +65,7 @@ stages:
       zh: 同步性
     detail:
       en: Co-occurrence across space
-      zh: 不同区域的并发
+      zh: 跨区域同时发生
     paper_id: 20260218_Yin_SA
   sq_ids:
   - sq1
@@ -100,10 +94,10 @@ stages:
     paper_id: 20261102_Yin_CEE
   - label:
       en: Energy
-      zh: 辐射活动
+      zh: 能量
     detail:
       en: Fire radiative activity
-      zh: 辐射活动代理指标
+      zh: 火辐射强度
     paper_id: 20261102_Yin_CEE
   sq_ids:
   - sq2
@@ -131,7 +125,7 @@ stages:
     paper_id: 20261102_Yin_CEE
   - label:
       en: Preparedness
-      zh: 灾害应对
+      zh: 防灾准备
     detail:
       en: Risk assessment and coordination
       zh: 风险评估与协同应对
@@ -155,7 +149,7 @@ modifiers:
     zh: 点火与景观
   detail:
     en: Ignition sources and biome context
-    zh: 点火来源与生物群系背景
+    zh: 点火源与生物群区
   target:
     en: Modulates weather → fire
     zh: 调节天气 → 火灾的转化
@@ -206,7 +200,7 @@ foundation:
     zh: 验证与不确定性
   note:
     en: Ongoing research direction
-    zh: 持续研究方向
+    zh: 在研方向
 legend:
   process:
     en: Process relationships

@@ -4,7 +4,7 @@
   title:
     en: How do climate change and natural variability shape the intensity, persistence, and synchronicity
       of climate extremes?
-    zh: 气候变化与自然变率如何共同影响极端气候事件的强度、持续性与同步性？
+    zh: 气候变化与自然变率如何影响气候极端事件的强度、持续性与同步性？
   paragraphs:
     en:
     - Climate extremes can persist through time, affect multiple regions simultaneously, or combine different
@@ -17,14 +17,11 @@
       increasing synchronicity of extreme fire weather and evaluates the contributions of climate change
       and natural variability. Open heatwave datasets and a compound-event detection toolbox provide reproducible
       foundations for comparing event characteristics and environmental responses.
-    - Building on these advances, my next steps are to investigate the mechanisms of concurrent and compound
-      extremes, including interactions among background warming, large-scale climate modes, and land-surface
-      conditions. The aim is to improve physical understanding and develop transferable approaches for
-      assessing evolving climate hazards across regions.
+    - Next, I will investigate the mechanisms of concurrent and compound extremes, including interactions among background warming, large-scale climate modes, and land-surface conditions. The aim is to improve physical understanding of these events and to develop approaches for assessing changing climate hazards that transfer across regions.
     zh:
-    - 气候极端事件可能长期持续、在多个区域同期发生，或与其他灾害条件相互叠加，其影响往往超出单一事件分析的范围。我的研究旨在解释气候变化、自然变率和陆气相互作用如何影响极端事件的强度、持续性与同步性，将热浪、复合极端事件和火险天气纳入共同的气候科学研究框架。
-    - 我结合观测、再分析与气候模拟，运用基于事件的分析、统计与地理空间方法，刻画极端事件特征并研究其驱动机制。已发表工作揭示了极端火险天气同步性的增加，并分析气候变化与自然变率的作用；开放热浪数据集和复合事件识别工具为比较事件特征及环境响应提供了可复现基础。
-    - 下一步将进一步探索同期与复合极端事件的形成机制，关注背景增暖、大尺度气候模态与陆面条件之间的相互作用，深化对极端事件的物理理解，并发展适用于不同区域的气候风险分析方法。
+    - 气候极端事件可能长时间持续、在多个区域同时发生，或与其他致灾因子叠加，其影响往往超出单一事件分析所能刻画的范围。我的研究旨在阐明气候变化、自然变率和陆气相互作用如何影响极端事件的强度、持续性与同步性，并在统一的气候科学框架下研究热浪、复合极端事件和火险天气。
+    - 研究结合观测、再分析资料与气候模拟，采用基于事件的分析以及统计和地理空间方法，刻画极端事件特征并分析其驱动因素。已发表工作揭示了极端火险天气同步性的增强，并评估了气候变化与自然变率的贡献；开放的热浪数据集和复合事件识别工具为比较事件特征及环境响应提供了可复现的基础。
+    - 下一步将研究并发与复合极端事件的形成机制，重点关注背景增暖、大尺度气候模态与陆面条件之间的相互作用，以加深对其物理过程的理解，并发展可推广至不同区域的气候灾害评估方法。
   paper_ids:
   - 20260218_Yin_SA
   - 20250228_Yin_SD
@@ -39,8 +36,7 @@
   paragraphs:
     en:
     - The influence of extreme fire weather on wildfire activity varies with fuels, ignitions, and landscape
-      context. Understanding this variation is essential for interpreting why some fires become exceptionally
-      large, fast-spreading, or radiatively active. I aim to identify the conditions that favor extreme
+      context. This variation helps explain why some fires become exceptionally large, fast-spreading, or radiatively intense. I aim to identify the conditions that favor extreme
       fires and explain how environmental drivers shape their occurrence, growth, and behavior across
       different regions and ecosystems.
     - I link climate records with satellite observations and individual fire events, combining event-based
@@ -55,9 +51,9 @@
       weather, fuels, and land use. The goal is to explain why these dimensions diverge across fires and
       ecosystems, and to evaluate how robust these relationships are across regions.
     zh:
-    - 极端火险天气对野火活动的影响随可燃物、点火和景观条件而变化。理解这些差异，有助于解释为何部分野火表现出异常规模、快速蔓延或强烈辐射活动。我的研究旨在识别促成极端野火的条件，解释环境驱动因素如何影响不同区域与生态系统中的野火发生、增长和行为。
-    - 我连接气候记录、卫星观测与单次野火事件，综合开展基于事件的分析、空间比较和统计建模。已发表研究阐明了持续火险天气波、热浪与野火活动之间的联系，并从规模、蔓延速度和辐射能量三个维度刻画了全球极端野火。能量极端火灾占过火面积的比例在温带针叶林和北方森林中上升，在热带与亚热带草地、稀树草原和灌丛中下降；森林中半数以上的此类火灾发生在极端火险天气下。
-    - 下一步将结合地球观测与可解释建模，研究极端野火规模、蔓延速度和辐射能量的环境驱动机制，包括火险天气、可燃物与土地利用的作用，解释这些维度在不同火灾与生态系统之间为何出现差异，并评估相关关系在不同区域的稳健性。
+    - 极端火险天气对野火活动的影响随可燃物、点火源和景观条件而变化，这种差异有助于解释为何部分野火规模异常、蔓延迅速或辐射强烈。我的研究旨在识别有利于极端野火发生的条件，阐明环境驱动因素如何影响不同区域和生态系统中野火的发生、增长与行为。
+    - 研究将气候记录与卫星观测及单场火灾事件相关联，结合基于事件的分析、空间对比和统计建模。已发表研究揭示了持续性火险天气波和热浪与野火活动的关系，并从规模、蔓延速度和辐射能量三个维度刻画了全球极端野火。能量极端火灾占过火面积的比例在温带针叶林和北方森林中上升，在热带与亚热带草地、稀树草原和灌丛中下降；森林中半数以上的此类火灾发生在极端火险天气条件下。
+    - 下一步将结合地球观测与可解释模型，研究极端野火规模、蔓延速度和辐射能量的环境驱动因素，包括火险天气、可燃物和土地利用的作用，解释这些维度在不同火灾和生态系统间出现差异的原因，并检验相关关系在不同区域的稳健性。
   paper_ids:
   - 20261102_Yin_CEE
   - 20260723_Yin_CEE
@@ -66,12 +62,11 @@
 - id: sq3
   title:
     en: Why do some extreme wildfires cause catastrophic impacts, and how can future risks be anticipated?
-    zh: 为何部分极端野火会造成灾难性影响，我们又该如何预判未来风险？
+    zh: 为何部分极端野火会造成灾难性影响？如何预判未来风险？
   paragraphs:
     en:
     - The severity of wildfire impacts depends on both fire behavior and the people, ecosystems, and infrastructure
-      in its path. Understanding this interaction is important for explaining spatial differences in disaster
-      risk and supporting preparedness. I aim to connect physical fire extremes with environmental consequences
+      in its path. This interaction helps explain spatial differences in disaster risk and is relevant to preparedness. I aim to connect physical fire extremes with environmental consequences
       and societal exposure, and to identify which conditions make extreme fires especially consequential.
     - I combine geospatial fire and climate information with exposure data, using event-based analysis,
       statistical methods, and data-driven approaches to investigate these relationships. Published work
@@ -80,15 +75,15 @@
       fires is concentrated in the Global South. Work on synchronous fire weather links concurrent conditions
       with fire activity and smoke-related air pollution, with implications for coordination and shared
       firefighting resources.
-    - Building on these results, I plan to develop approaches for anticipating extreme fire behavior and
+    - I plan to develop approaches for anticipating extreme fire behavior and
       disaster risk, especially where impact records are scarce. I will assess environmental drivers
       and potential changes under future climates through explainable modeling, with attention to validation
       and uncertainty. The long-term goal is to provide scientific evidence that can inform risk assessment
       and preparedness, particularly in regions with limited response resources.
     zh:
-    - 野火影响的严重程度取决于火灾行为，以及受影响的人群、生态系统与基础设施。理解这些因素的共同作用，有助于解释灾害风险的空间差异并支持灾害应对。我的研究旨在连接野火物理极端性、环境后果与社会暴露，识别使极端野火产生严重影响的关键条件。
-    - 我整合野火、气候与暴露的地理空间信息，运用基于事件的分析、统计及数据驱动方法研究相关联系。已发表研究将单场火灾与已记录的野火灾害相关联，发现峰值火能量最能区分造成灾害的火灾，而能量极端火灾的人口和输电线暴露主要集中在全球南方。火险天气同步性研究揭示了同期条件与火灾活动、烟雾相关空气污染之间的联系，并讨论其对跨区域协调和共享灭火资源的影响。
-    - 下一步将在此基础上发展极端野火行为与灾害风险的预判方法，尤其关注灾害记录匮乏的地区；结合可解释建模评估环境驱动因素与未来气候下的潜在变化，并重视模型验证和不确定性，为风险评估与灾害应对提供科学依据，特别是应对资源有限的地区。
+    - 野火影响的严重程度既取决于火行为，也取决于受影响区域内的人口、生态系统与基础设施。厘清二者的相互作用，有助于解释灾害风险的空间差异，并为防灾准备提供支撑。我的研究旨在将野火的物理极端性与其环境后果和社会暴露联系起来，识别使极端野火造成严重影响的关键条件。
+    - 研究整合野火、气候与暴露数据的地理空间信息，采用基于事件的分析、统计方法和数据驱动方法分析上述关系。已发表研究将单场火灾与有记录的野火灾害相匹配，发现峰值火能量最能区分造成灾害的火灾，而能量极端火灾的人口和输电线暴露主要集中在全球南方。火险天气同步性研究揭示了同期极端条件与火灾活动及烟雾相关空气污染之间的联系，并讨论了其对跨区域协调和灭火资源共享的意义。
+    - 下一步将发展极端野火行为与灾害风险的预判方法，重点关注灾害记录匮乏的地区；利用可解释模型评估环境驱动因素及未来气候下的可能变化，并重视模型验证与不确定性分析。长期目标是为风险评估和防灾准备提供科学依据，尤其是应对资源有限的地区。
   paper_ids:
   - 20261102_Yin_CEE
   - 20260218_Yin_SA
