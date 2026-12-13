@@ -1,4 +1,5 @@
 ---
+image_caption: Conceptual framework of wet-dry transition wildfires and their global link with burned area
 record_id: 20261207_He_NC
 summary: Rapid shifts from wet to dry conditions within a season are linked to wildfire burned area and exposure worldwide.
 ---

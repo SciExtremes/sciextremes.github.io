@@ -1,5 +1,6 @@
 ---
 translated_title: 次季节干湿转换标示全球野火热点
+image_caption: 干湿转换型野火的概念框架及其与过火面积的全球关联
 record_id: 20261207_He_NC
 summary: 季节内由湿转干的快速转换与全球野火过火面积及暴露密切相关。
 ---

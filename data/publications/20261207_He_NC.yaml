@@ -26,7 +26,7 @@ display:
   featured: false
   home: false
   order: 0
-  image: false
+  image: true
   media: true
   attention: true
 year: 2026
@@ -34,9 +34,9 @@ links:
 - label: PDF
   url: https://www.nature.com/articles/s41467-026-80375-1_reference.pdf
 date_precision: day
-image: ''
+image: publications/20261207_He_NC.jpg
 image_fit: contain
 paper_ids: []
 image_alt:
-  en: ''
-  zh: ''
+  en: Illustration of how a wet period followed by drought raises wildfire risk, above a world map of the link strength between wet-dry transitions and burned area
+  zh: 湿润期后转入干旱如何提升野火风险的示意图，以及干湿转换与过火面积关联强度的全球分布图
