@@ -1,0 +1,88 @@
+/* Framework relationships are qualitative; text is shared across breakpoints. */
+.research-mechanism { padding-block: var(--section-space); }
+.research-framework { margin: 0; color: var(--text); }
+.research-framework > h2, .scientific-questions > h2 { font-size: var(--heading-section); line-height: 1.25; }
+.framework-layout { display: grid; grid-template-columns: minmax(0, 1fr) max-content minmax(0, 1fr) max-content minmax(0, 1fr) max-content minmax(0, 1fr); row-gap: 28px; }
+.framework-controls, .framework-stages { display: grid; grid-template-columns: subgrid; grid-column: 1 / -1; }
+.framework-controls { align-items: stretch; }
+.framework-context { grid-column: 1 / 3; position: relative; color: var(--diagram-muted); font-size: 16px; }
+.framework-context span { display: block; position: relative; top: -16px; max-width: 160px; text-align: center; }
+.framework-context svg { position: absolute; width: 100%; height: 150px; bottom: -28px; overflow: visible; }
+.framework-context svg > path { fill: none; stroke: var(--diagram-modulator); stroke-width: 1.4; vector-effect: non-scaling-stroke; }
+.framework-context marker path { fill: var(--diagram-modulator); }
+.framework-grouped-modifiers { grid-column: 3 / 6; display: grid; grid-template-columns: 1fr 1fr; gap: 24px; position: relative; }
+.framework-grouped-modifiers::after { content: ""; position: absolute; left: 25%; right: 25%; top: 100%; height: 14px; border: 1.5px solid var(--diagram-modulator); border-top: 0; border-radius: 0 0 8px 8px; }
+.framework-modifier { min-width: 0; overflow-wrap: anywhere; padding: 16px 12px; border: 1px solid var(--diagram-line); border-radius: 12px; background: var(--diagram-fuel-surface); text-align: center; }
+.framework-modifier strong { font-size: 18px; font-weight: 650; line-height: 1.3; display: block; }
+.framework-modifier p { margin: 8px 0 0; font-size: 16px; line-height: 1.4; color: var(--diagram-muted); }
+.framework-target { display: none; }
+.framework-terminal-modifier { grid-column: 7; position: relative; background: var(--diagram-impact-surface); }
+.framework-terminal-modifier::after { content: "↓"; position: absolute; top: 100%; left: 50%; transform: translateX(-50%); color: var(--diagram-impact); font-size: 25px; line-height: 28px; }
+.framework-stage { position: relative; min-width: 0; overflow-wrap: anywhere; padding: 22px 18px 12px; border: 1px solid var(--diagram-line); border-top: 3px solid currentColor; border-radius: 12px; background: var(--paper); }
+.framework-tone-blue { color: var(--diagram-climate); }
+.framework-tone-amber { color: var(--diagram-weather); }
+.framework-tone-green { color: var(--diagram-fire); }
+.framework-tone-slate { color: var(--diagram-impact); }
+.framework-stage h3 { color: var(--text); font-size: 21px; line-height: 1.25; min-height: 2.5em; margin: 0 0 12px; }
+.framework-icon { width: 116px; height: 100px; margin: 0 auto 18px; }
+.framework-icon-disc { fill: var(--diagram-climate-surface); }
+.framework-tone-amber .framework-icon-disc { fill: var(--diagram-weather-surface); }
+.framework-tone-green .framework-icon-disc { fill: var(--diagram-fire-surface); }
+.framework-tone-slate .framework-icon-disc { fill: var(--diagram-impact-surface); }
+.framework-stage dl { margin: 0; }
+.framework-stage dl > div { padding: 14px 0; border-bottom: 1px solid var(--diagram-divider); min-height: 102px; }
+.framework-stage dl > div:last-child { border: 0; }
+.framework-stage dt { font-size: 18px; line-height: 1.3; color: var(--text); font-weight: 650; }
+.framework-stage dd { margin: 8px 0 0; font-size: 16px; line-height: 1.4; color: var(--diagram-muted); }
+.framework-relation { position: relative; display: flex; align-items: center; justify-content: center; padding-inline: 12px; font-size: 14px; color: var(--diagram-muted); }
+.framework-relation-label { white-space: nowrap; transform: translateY(26px); }
+.framework-process-arrow { position: absolute; left: 0; right: 0; top: 50%; border-top: 1.5px solid var(--diagram-process); }
+.framework-process-arrow::after { content: ""; position: absolute; top: -4px; right: 0; border-top: 4px solid transparent; border-bottom: 4px solid transparent; border-left: 7px solid var(--diagram-process); }
+.framework-modulator::before { content: ""; position: absolute; left: 50%; top: -14px; height: calc(50% + 7px); border-left: 1.5px solid var(--diagram-modulator); }
+.framework-modulator::after { content: ""; position: absolute; left: calc(50% - 4px); top: calc(50% - 7px); border-top: 7px solid var(--diagram-modulator); border-left: 4px solid transparent; border-right: 4px solid transparent; }
+.framework-inline-relation { display: none; }
+/* Switch earlier than the narrow four-panel layout; text stays at reading size. */
+@media (max-width: 1279px) {
+  .framework-layout { display: block; }
+  .framework-controls { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 20px; margin-bottom: 28px; }
+  .framework-context { grid-column: 1 / -1; }
+  .framework-context span { position: static; max-width: none; text-align: left; }
+  .framework-context svg, .framework-grouped-modifiers::after, .framework-terminal-modifier::after { display: none; }
+  .framework-grouped-modifiers { display: contents; }
+  .framework-terminal-modifier { grid-column: auto; }
+  .framework-target { display: block; margin-top: 10px; color: var(--diagram-muted); font-size: 14px; }
+  .framework-stages { grid-template-columns: 1fr 1fr; gap: 28px; }
+  .framework-relation { display: none; }
+  .framework-inline-relation { display: block; padding-bottom: 8px; font-size: 14px; color: var(--diagram-muted); }
+  .framework-inline-relation::before { content: "↓ "; }
+  .framework-stage dl > div { min-height: 0; }
+  .framework-stage h3 { min-height: 0; }
+}
+@media (max-width: 760px) {
+  .framework-controls, .framework-stages { grid-template-columns: 1fr; }
+  .framework-controls { gap: 12px; margin-bottom: 24px; }
+  .framework-stages { gap: 22px; }
+  .framework-modifier { text-align: left; padding: 16px 18px; }
+  .framework-stage { padding: 20px; }
+  .framework-icon { width: 110px; height: 94px; }
+  }
+
+/* One outer container aligns the framework and every question; no text-specific width caps. */
+.framework-introduction { margin: 0 0 36px; color: var(--muted); text-wrap: auto; }
+.scientific-questions { padding-block: var(--section-space); }
+.questions-introduction { margin-bottom: 36px; }
+.scientific-question { display: grid; grid-template-columns: 80px minmax(0, 1fr); gap: 36px; padding-block: 40px; border-top: 1px solid var(--line); scroll-margin-top: 88px; }
+.scientific-question:last-child { border-bottom: 1px solid var(--line); }
+.question-number { margin: 0; font-size: 27px; font-weight: 650; line-height: 1.3; color: var(--diagram-support); }
+.question-copy { min-width: 0; overflow-wrap: anywhere; }
+.question-copy h3 { font-size: clamp(23px, 2.1vw, 28px); line-height: 1.3; margin-bottom: 24px; }
+.question-paragraph { margin: 0; color: var(--body-copy); line-height: 1.75; text-wrap: pretty; }
+.question-copy .eyebrow { margin: 26px 0 12px; }
+.question-resources { list-style: none; padding: 0; margin: 0; display: grid; gap: 8px; font-size: 16px; line-height: 1.55; }
+.question-resources li { margin: 0; }
+.resource-meta { color: var(--muted); }
+@media (max-width: 760px) {
+  .scientific-question { grid-template-columns: 1fr; gap: 10px; padding-block: 30px; }
+  .question-number { font-size: 21px; }
+}
+

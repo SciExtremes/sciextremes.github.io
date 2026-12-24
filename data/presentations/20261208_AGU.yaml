@@ -1,0 +1,25 @@
+id: 20261208_AGU
+date: '2026-12-08'
+event: AGU 2026
+event_url: https://studio.m-anage.com/agu/agu26/meetingapp.cgi/Paper/2073159
+location: Moscone Center, San Francisco, United States
+location_label:
+  en: Moscone Center, San Francisco, United States
+  zh: 美国旧金山，莫斯科尼会议中心
+kind: poster
+paper_ids: []
+links:
+- label: posterPDF
+  url: /uploads/20261208_AGU.pdf
+image: presentations/20261208_AGU.jpg
+image_fit: cover
+display:
+  visible: true
+  featured: false
+  home: false
+  order: 0
+  image: true
+date_precision: day
+image_alt:
+  en: Cong Yin standing beside the poster at board NH21C-2704 in the AGU 2026 poster hall
+  zh: 殷聪在 AGU 2026 海报厅 NH21C-2704 展板旁展示海报

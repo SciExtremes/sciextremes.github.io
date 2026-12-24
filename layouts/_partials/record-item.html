@@ -1,0 +1,13 @@
+<article class="record-row" id="record-{{ .record.id }}">
+  <div class="record-copy">
+    {{ if .record.display.featured }}<p class="eyebrow item-featured">{{ i18n "featured" }}</p>{{ end }}
+    {{ partial "record-meta.html" .record }}
+    <h2><a href="{{ .page.RelPermalink }}">{{ .title }}</a></h2>
+    {{ with .record.location_label }}<p class="muted">{{ index . site.Language.Lang }}</p>{{ else }}{{ with .record.location }}<p class="muted">{{ . }}</p>{{ end }}{{ end }}
+    {{ with .summary }}<p class="muted">{{ . }}</p>{{ end }}
+    {{ if eq .page.Section "data" }}{{ partial "resource-meta.html" .record }}{{ end }}
+    {{ if eq .page.Section "media" }}{{ partial "story-coverage.html" . }}{{ end }}
+    {{ partial "item-actions.html" . }}
+  </div>
+  {{ partial "image.html" (merge . (dict "list" true)) }}
+</article>

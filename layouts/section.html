@@ -1,0 +1,8 @@
+{{ define "main" }}
+  {{ partial "page-heading.html" . }}
+  {{ $items := partial "items.html" (dict "site" .Site "section" .Section) }}
+  <div class="container section-list">
+    {{ partial "year-list.html" (dict "items" (partial "sort-items.html" (dict "items" $items "mode" "yearly")) "template" "record-item.html") }}
+  </div>
+  {{ with .Content }}<section class="container section-notes"><div class="prose">{{ . }}</div></section>{{ end }}
+{{ end }}

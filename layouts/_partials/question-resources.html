@@ -1,0 +1,37 @@
+{{/* Research owns its curated related work; titles and URLs resolve from shared records.
+     Each work appears once: a data record or presentation whose paper is already listed is skipped.
+     Titles follow the shared title rule: papers keep their published title, other records use the page language. */}}
+{{ $resources := slice }}
+{{ $paperIDs := slice }}
+{{ range .related }}{{ if eq .section "publications" }}{{ $paperIDs = $paperIDs | append .id }}{{ end }}{{ end }}
+{{ range .related }}
+  {{ $entry := . }}
+  {{ range partial "related-pages.html" (dict "section" .section "ids" (slice .id)) }}
+    {{ $record := partial "record.html" . }}
+    {{ if or (eq $entry.section "publications") (not (intersect ($record.paper_ids | default slice) $paperIDs)) }}
+      {{ $resources = $resources | append (dict "page" . "record" $record "title" (partial "title.html" .) "ongoing" $entry.ongoing) }}
+    {{ end }}
+  {{ end }}
+{{ end }}
+{{ if $resources }}
+  <h4 class="eyebrow">{{ i18n "relatedWork" }}</h4>
+  <ul class="question-resources">
+    {{ range $item := $resources }}
+      {{ $parts := slice }}
+      {{ $year := (time.AsTime .record.date).Year }}
+      {{ if eq .page.Section "presentations" }}
+        {{ $event := (index (.record.event_label | default dict) site.Language.Lang) | default .record.event | default "" }}
+        {{ with $event }}{{ $parts = $parts | append . }}{{ end }}
+        {{ if .record.kind }}{{ $parts = $parts | append (partial "presentation-kind.html" .record) }}{{ end }}
+        {{ if not (in $event (string $year)) }}{{ $parts = $parts | append (string $year) }}{{ end }}
+      {{ else if eq .page.Section "publications" }}
+        {{ with partial "publication-venue.html" .record }}{{ $parts = $parts | append (printf "<em>%s</em>" .) }}{{ end }}
+        {{ $parts = $parts | append (string (int (.record.year | default $year))) }}
+      {{ else }}
+        {{ $parts = $parts | append (i18n .page.Section) (string $year) }}
+      {{ end }}
+      {{ if .ongoing }}{{ $parts = $parts | append (i18n "ongoing") }}{{ end }}
+      <li><a href="{{ .page.RelPermalink }}">{{ .title }}</a> <span class="resource-meta">· {{ delimit $parts " · " | safeHTML }}</span></li>
+    {{ end }}
+  </ul>
+{{ end }}

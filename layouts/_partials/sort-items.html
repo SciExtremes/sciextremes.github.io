@@ -1,0 +1,18 @@
+{{/* Section lists group by year; within a year, homepage highlights come first, then other features, then the rest. Publications share this order with the homepage. */}}
+{{ $mode := .mode | default "section" }}
+{{ $items := slice }}
+{{ range .items }}
+  {{ $priority := .record.display.order }}
+  {{ $year := int (.record.year | default (time.AsTime .date).Year) }}
+  {{ $items = $items | append (merge . (dict "sortPinned" (gt $priority 0) "sortYear" $year)) }}
+{{ end }}
+{{ $items = sort $items "record.id" "asc" }}
+{{ $items = sort $items "date" "desc" }}
+{{ $items = sort $items "record.display.order" "asc" }}
+{{ $items = sort $items "sortPinned" "desc" }}
+{{ if eq $mode "yearly" }}
+  {{ $items = sort $items "record.display.featured" "desc" }}
+  {{ $items = sort $items "record.display.home" "desc" }}
+  {{ $items = sort $items "sortYear" "desc" }}
+{{ end }}
+{{ return $items }}

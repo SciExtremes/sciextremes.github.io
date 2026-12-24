@@ -1,0 +1,19 @@
+<article class="publication" id="paper-{{ .record.id }}">
+  <div class="publication-grid"><div class="publication-main">
+    {{ if .record.display.featured }}<p class="eyebrow item-featured">{{ i18n "featured" }}</p>{{ end }}
+    <h3><a href="{{ .page.RelPermalink }}">{{ .record.title }}</a></h3>
+    {{ if and (eq site.Language.Lang "zh") .page.Params.translated_title }}<p class="translated-title">{{ .page.Params.translated_title }}</p>{{ end }}
+    <p class="authors">{{ partial "authors.html" .record }}</p>
+    {{ partial "author-roles.html" .record }}
+    {{ partial "publication-status.html" .record }}
+    {{ partial "publication-meta.html" . }}
+    {{ partial "publication-links.html" . }}
+    {{ if .record.display.media }}{{ with index hugo.Data.coverage .record.id }}
+      <p class="coverage-links"><span>{{ i18n "mediaCoverage" }}{{ i18n "colon" }}</span>{{ range $i, $r := . }}{{ if $i }}<span class="outlet-sep" aria-hidden="true"> · </span>{{ end }}<a href="{{ $r.url }}">{{ $r.outlet }}</a>{{ end }}</p>
+    {{ end }}{{ end }}
+    {{ $stories := partial "items.html" (dict "site" .page.Site "section" "media") }}
+    {{ $related := where $stories "record.paper_ids" "intersect" (slice .record.id) }}
+    {{ range $related }}<a class="related-media-link" href="{{ .page.RelPermalink }}">{{ i18n "relatedMedia" }} ›</a>{{ end }}
+  </div>{{ partial "image.html" (merge . (dict "list" true)) }}</div>
+  {{ partial "altmetric.html" .record }}
+</article>

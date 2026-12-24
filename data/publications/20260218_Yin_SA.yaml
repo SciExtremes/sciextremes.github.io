@@ -1,0 +1,35 @@
+id: 20260218_Yin_SA
+title: Increasing synchronicity of global extreme fire weather
+authors:
+- Cong Yin
+- John T. Abatzoglou
+- Matthew W. Jones
+- Alison C. Cullen
+- Mojtaba Sadegh
+- Juanle Wang
+- Yangxiaoyue Liu
+journal: Science Advances
+date: '2026-02-18'
+doi: 10.1126/sciadv.adx8813
+volume: '12'
+number: '8'
+pages: eadx8813
+links:
+- label: dataCode
+  url: https://doi.org/10.5061/dryad.cfxpnvxkp
+image: publications/20260218_Yin_SA.jpg
+display:
+  visible: true
+  featured: true
+  home: true
+  order: 0
+  image: true
+  media: true
+  attention: true
+year: 2026
+date_precision: day
+image_fit: contain
+paper_ids: []
+image_alt:
+  en: ''
+  zh: ''

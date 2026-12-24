@@ -1,0 +1,143 @@
+# Shared bilingual framework text for the Research diagram.
+title:
+  en: Research Framework
+  zh: 研究框架
+description:
+  en: Climate change and natural variability shape the intensity, persistence, and synchronicity of extreme conditions. Their effect on wildfire depends on fuels, ignitions, and landscape context, and the consequences of fire depend on exposure and vulnerability. My research examines how these processes are coupled, drawing on Earth observations, climate analysis, and data-driven methods to address scientific questions on the detection, mechanisms, attribution, and impacts of wildfires and climate extremes.
+  zh: 气候变化与自然变率影响极端条件的强度、持续性和同步性；这些条件对野火的作用受可燃物、点火源和景观条件调节，野火的后果还取决于暴露度和脆弱性。我的研究关注这些过程的耦合机制，基于地球观测、气候分析和数据驱动方法回答关于野火和极端气候事件的检测、机制、归因和影响的一系列科学问题。
+context:
+  en: Hydroclimatic controls
+  zh: 水文气候调控
+stages:
+- id: drivers
+  title:
+    en: Climate drivers
+    zh: 气候驱动
+  terms:
+  - label:
+      en: Climate change
+      zh: 气候变化
+    detail:
+      en: Changing background climate
+      zh: 变化的气候背景
+  - label:
+      en: Natural variability
+      zh: 自然变率
+    detail:
+      en: Modes and circulation
+      zh: 气候模态与环流
+  - label:
+      en: Climate extremes
+      zh: 极端气候事件
+    detail:
+      en: Heatwaves, droughts, and compound events
+      zh: 热浪、干旱与复合事件
+- id: weather
+  title:
+    en: Extreme fire weather
+    zh: 极端火险天气
+  relation:
+    en: Shapes
+    zh: 驱动
+  terms:
+  - label:
+      en: Intensity
+      zh: 强度
+    detail:
+      en: Severity of conditions
+      zh: 火险天气条件的严峻程度
+  - label:
+      en: Persistence
+      zh: 持续性
+    detail:
+      en: Duration of extremes
+      zh: 极端条件的持续时间
+  - label:
+      en: Synchronicity
+      zh: 同步性
+    detail:
+      en: Co-occurrence across space
+      zh: 跨区域同时发生
+- id: activity
+  title:
+    en: Wildfire behavior
+    zh: 野火行为
+  relation:
+    en: Favors
+    zh: 促成
+  terms:
+  - label:
+      en: Size
+      zh: 规模
+    detail:
+      en: Burned area
+      zh: 过火面积
+  - label:
+      en: Speed
+      zh: 速度
+    detail:
+      en: Fire spread and growth
+      zh: 野火蔓延与增长
+  - label:
+      en: Energy
+      zh: 能量
+    detail:
+      en: Fire radiative power
+      zh: 火辐射功率
+- id: impacts
+  title:
+    en: Impacts & risks
+    zh: 影响与风险
+  relation:
+    en: Influences
+    zh: 影响
+  terms:
+  - label:
+      en: Air quality
+      zh: 空气质量
+    detail:
+      en: Fire-sourced smoke
+      zh: 火灾烟雾
+  - label:
+      en: Exposure & risk
+      zh: 暴露与风险
+    detail:
+      en: People, ecosystems, and infrastructure
+      zh: 人口、生态系统与基础设施
+  - label:
+      en: Preparedness
+      zh: 防灾准备
+    detail:
+      en: Risk assessment and coordination
+      zh: 风险评估与协同应对
+modifiers:
+- id: fuel
+  title:
+    en: Fuel conditions
+    zh: 可燃物条件
+  detail:
+    en: Moisture and availability
+    zh: 含水量与可利用性
+  target:
+    en: Modulates weather → fire
+    zh: 调节天气 → 火灾的转化
+- id: ignition
+  title:
+    en: Ignition & landscape
+    zh: 点火与景观
+  detail:
+    en: Ignition sources and biome context
+    zh: 点火源与生物群区
+  target:
+    en: Modulates weather → fire
+    zh: 调节天气 → 火灾的转化
+- id: exposure
+  title:
+    en: Exposure & vulnerability
+    zh: 暴露与脆弱性
+  detail:
+    en: People, ecosystems, and infrastructure
+    zh: 人口、生态系统与基础设施
+  target:
+    en: Modulates fire → impacts
+    zh: 调节火灾 → 影响的转化

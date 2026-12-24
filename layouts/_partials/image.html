@@ -1,0 +1,9 @@
+{{/* Scientific figures and software interfaces are fitted, never cropped. Photos may opt into cover. */}}
+{{ $record := .record }}
+{{/* List thumbnails follow the --list-image widths in tokens.css and layout.css. */}}
+{{ $sizes := cond (default false .list) "(max-width: 520px) 100vw, (max-width: 760px) 200px, (max-width: 1000px) 230px, 300px" "(max-width: 760px) 100vw, 50vw" }}
+{{ if and $record.display.image $record.image }}
+  {{ with partial "image-data.html" (dict "path" $record.image) }}
+    <img class="record-image {{ if eq $record.image_fit "cover" }}image-cover{{ else }}image-contain{{ end }}" src="{{ .src }}"{{ with .srcset }} srcset="{{ . }}" sizes="{{ $sizes }}"{{ end }} alt="{{ (index $record.image_alt site.Language.Lang) | default ($.page.Params.image_caption) | default ($.page.Params.translated_title) | default $.title }}" loading="lazy"{{ if .width }} width="{{ .width }}" height="{{ .height }}"{{ end }}>
+  {{ end }}
+{{ end }}

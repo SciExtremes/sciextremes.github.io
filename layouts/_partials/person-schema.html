@@ -1,0 +1,6 @@
+{{/* Structured identity for search engines; facts come from the shared profile. */}}
+{{ $profile := hugo.Data.profile }}{{ $lang := site.Language.Lang }}
+{{ $sameAs := slice }}{{ range $profile.links }}{{ if hasPrefix .url "https://" }}{{ $sameAs = $sameAs | append .url }}{{ end }}{{ end }}
+{{ $person := dict "@context" "https://schema.org" "@type" "Person" "name" (index $profile $lang).name "jobTitle" (index $profile $lang).role "url" site.Home.Permalink "affiliation" (dict "@type" "CollegeOrUniversity" "name" (index $profile.affiliation.name $lang) "url" $profile.affiliation.url) "sameAs" $sameAs }}
+{{ with resources.Get (printf "images/%s" $profile.portrait) }}{{ $person = merge $person (dict "image" (.Fit "800x800 jpg").Permalink) }}{{ end }}
+<script type="application/ld+json">{{ $person | jsonify | safeJS }}</script>

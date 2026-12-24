@@ -1,0 +1,36 @@
+{{/* Shared text serves every viewport; connection labels own intrinsic grid columns. */}}
+{{ $f := hugo.Data.framework }}{{ $lang := .Site.Language.Lang }}
+{{ $layout := hugo.Data.research_layout }}
+<figure class="research-framework" aria-labelledby="framework-title">
+  <h2 id="framework-title">{{ index $f.title $lang }}</h2>
+  <p class="framework-introduction">{{ index $f.description $lang }}</p>
+  <div class="framework-layout">
+    <div class="framework-controls">
+      <div class="framework-context">
+        <span>{{ index $f.context $lang }}</span>
+        <svg viewBox="0 0 240 150" preserveAspectRatio="none" aria-hidden="true"><defs><marker id="hydro-tip" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0 10 5 0 10z"/></marker></defs><path d="M88 148 C88 52 118 52 238 52" marker-end="url(#hydro-tip)"/></svg>
+      </div>
+      <div class="framework-grouped-modifiers">{{ range first $layout.modifier_group_size $f.modifiers }}{{ partial "framework-modifier.html" (dict "item" . "lang" $lang) }}{{ end }}</div>
+      {{ range after $layout.modifier_group_size $f.modifiers }}{{ partial "framework-modifier.html" (dict "item" . "lang" $lang "terminal" true) }}{{ end }}
+    </div>
+    <div class="framework-stages">
+      {{ range $index, $stage := $f.stages }}
+        {{ $style := index $layout.stages $index }}
+        {{ with .relation }}<div class="framework-relation{{ if $style.modulated }} framework-modulator{{ end }}" aria-hidden="true"><span class="framework-process-arrow"></span><span class="framework-relation-label">{{ index . $lang }}</span></div>{{ end }}
+        <div class="framework-stage framework-tone-{{ $style.tone }}">
+          {{ with .relation }}<span class="framework-inline-relation" aria-hidden="true">{{ index . $lang }}</span>{{ end }}
+          <h3>{{ index .title $lang }}</h3>
+          {{ partial "framework-icon.html" $style.icon }}
+          <dl>
+            {{ range .terms }}
+              <div>
+                <dt>{{ index .label $lang }}</dt>
+                <dd>{{ index .detail $lang }}</dd>
+              </div>
+            {{ end }}
+          </dl>
+        </div>
+      {{ end }}
+    </div>
+  </div>
+</figure>

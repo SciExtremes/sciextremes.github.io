@@ -1,0 +1,80 @@
+# One bilingual paragraph per question; related work may list publications, data and presentations.
+# Research owns these associations; other records do not store question IDs.
+- id: sq1
+  title:
+    en: How do climate change and natural variability shape the intensity, persistence, and synchronicity
+      of climate extremes?
+    zh: 气候变化与自然变率如何影响极端气候事件的强度、持续性与同步性？
+  summary:
+    en: Climate extremes can persist through time, occur in several regions at once, or combine with other
+      hazards, producing impacts that single-event analyses may miss. This question asks how climate change
+      and natural variability shape the intensity, persistence, and synchronicity of heatwaves, compound
+      events, and fire weather, and how land–atmosphere interactions contribute to their development.
+      Published work shows that extreme fire weather has become more synchronous within and across regions,
+      with more than half of the observed increase attributable to human-caused climate change, and provides
+      open heatwave datasets and a compound-event detection toolbox. Ongoing work examines the drivers
+      of the record-breaking concurrent heat extremes of 2023, including background warming, large-scale
+      climate modes, and land-surface feedbacks.
+    zh: 极端气候事件可能长时间持续、在多个区域同时发生，或与其他致灾因子叠加，其影响往往超出单一事件分析所能刻画的范围。该问题关注气候变化与自然变率如何影响热浪、复合事件和火险天气的强度、持续性与同步性，以及陆气相互作用在其形成中的作用。已发表工作表明，极端火险天气在区域内和区域间的同步性增强，观测到的增幅中一半以上可归因于人为气候变化；相关工作还发布了开放的热浪数据集和复合事件检测工具。在研工作分析
+      2023 年破纪录并发高温极端事件的驱动因素，包括背景增暖、大尺度气候模态和陆面反馈。
+  related:
+  - section: publications
+    id: 20260218_Yin_SA
+  - section: publications
+    id: 20250228_Yin_SD
+  - section: publications
+    id: 20220916_Yin_CRM
+  - section: presentations
+    id: 20261210_AGU
+    ongoing: true
+- id: sq2
+  title:
+    en: Under what conditions does extreme fire weather contribute to extreme fires, and what controls
+      their behavior?
+    zh: 极端火险天气在何种条件下促成极端火灾，其行为受哪些因素控制？
+  summary:
+    en: The effect of extreme fire weather on wildfire activity depends on fuels, ignitions, and landscape
+      context, which helps explain why some fires become exceptionally large, fast-spreading, or radiatively
+      intense. This question asks under what conditions extreme fire weather leads to extreme fires and
+      which environmental factors control their growth and behavior across regions and ecosystems. Published
+      studies show that fire weather waves and heatwaves coincide with a disproportionate share
+      of burned area, that sub-seasonal wet–dry transitions are associated with a higher probability of
+      wildfire occurrence, and that the share of burned area from energetically extreme fires has increased
+      in temperate conifer and boreal forests. Ongoing work uses Earth observations and explainable machine
+      learning to model the drivers of extreme fire size, spread speed, and energy.
+    zh: 极端火险天气对野火活动的影响随可燃物、点火源和景观条件而变化，这有助于解释为何部分野火规模异常、蔓延迅速或辐射强烈。该问题关注极端火险天气在何种条件下导致极端火灾，以及哪些环境因素控制不同区域和生态系统中野火的增长与行为。已发表研究表明，火险天气波和热浪期间的过火面积占比明显偏高，次季节干湿转换与更高的野火发生概率相关，能量极端火灾占过火面积的比例在温带针叶林和北方森林中上升。在研工作利用地球观测与可解释机器学习，模拟极端火灾规模、蔓延速度和火辐射能量的驱动因素。
+  related:
+  - section: publications
+    id: 20261102_Yin_CEE
+  - section: publications
+    id: 20260723_Yin_CEE
+  - section: publications
+    id: 20260617_Kalashnikov_SA
+  - section: publications
+    id: 20261207_He_NC
+  - section: presentations
+    id: 20261208_AGU
+    ongoing: true
+- id: sq3
+  title:
+    en: Why do some extreme fires cause catastrophic impacts, and how can future risks be anticipated?
+    zh: 为何部分极端火灾会造成灾难性影响？如何预判未来风险？
+  summary:
+    en: The severity of wildfire impacts depends on both fire behavior and the people, ecosystems, and
+      infrastructure exposed to it. This question asks which conditions make extreme fires especially
+      consequential and how such risks can be anticipated, particularly where impact records are scarce.
+      Published work links individual fires to recorded wildfire disasters and finds that peak fire energy
+      distinguishes disaster-linked fires more clearly than size or spread speed, while population and
+      powerline exposure to energetically extreme fires is concentrated in the Global South. Work on synchronous
+      fire weather relates concurrent extremes to fire-sourced air pollution and to the sharing of firefighting
+      resources. Next, I will assess environmental drivers and possible changes under future climates
+      with explainable models, with attention to validation and uncertainty.
+    zh: 野火影响的严重程度既取决于火行为，也取决于暴露于其中的人口、生态系统与基础设施。该问题关注哪些条件使极端火灾造成严重影响，以及如何预判相关风险，尤其是在灾害记录匮乏的地区。已发表研究将单场火灾与有记录的野火灾害相匹配，发现峰值火辐射能量比规模和蔓延速度更能区分致灾火灾，而能量极端火灾的人口和输电线暴露主要集中在全球南方。火险天气同步性研究则将同期极端条件与火源空气污染及灭火资源共享联系起来。下一步将利用可解释模型评估环境驱动因素及未来气候下的可能变化，并重视模型验证与不确定性分析。
+  related:
+  - section: publications
+    id: 20261102_Yin_CEE
+  - section: publications
+    id: 20260218_Yin_SA
+  - section: presentations
+    id: 20261208_AGU
+    ongoing: true

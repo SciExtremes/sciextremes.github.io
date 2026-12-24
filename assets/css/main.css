@@ -1,0 +1,60 @@
+/* Native fonts avoid remote dependencies and keep EN/ZH equally legible. */
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; scroll-padding-top: 76px; }
+body {
+  margin: 0;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  color: var(--text);
+  background: var(--paper);
+  font-family: system-ui, "Segoe UI", "PingFang SC", "Noto Sans", "Microsoft YaHei", sans-serif;
+  font-size: 17px;
+  line-height: 1.55;
+  -webkit-font-smoothing: antialiased;
+}
+main { flex: 1; min-width: 0; }
+body:has(dialog[open]) { overflow: hidden; }
+a { color: var(--accent); text-decoration: none; text-underline-offset: .2em; }
+a:hover { text-decoration: underline; }
+button, input { font: inherit; }
+button { cursor: pointer; }
+img { display: block; max-width: 100%; height: auto; }
+svg { display: block; flex-shrink: 0; }
+h1, h2, h3 {
+  margin: 0 0 16px;
+  line-height: 1.12;
+  letter-spacing: -.035em;
+  font-weight: 650;
+  text-wrap: balance;
+  overflow-wrap: anywhere;
+}
+h1 { font-size: clamp(36px, 5vw, 64px); }
+h2 { font-size: clamp(26px, 3vw, 40px); }
+h3 { font-size: 23px; }
+p { margin: 0 0 18px; }
+ul, ol { padding-left: 24px; }
+li + li { margin-top: 8px; }
+html:lang(zh) { line-height: 1.7; }
+:lang(zh) h1, :lang(zh) h2, :lang(zh) h3 { letter-spacing: -.015em; line-height: 1.25; }
+:focus-visible { outline: 3px solid var(--accent); outline-offset: 4px; }
+[hidden] { display: none !important; }
+.muted { color: var(--muted); }
+.surface { background: var(--surface); }
+.eyebrow { margin-bottom: 16px; color: var(--muted); font-size: 13px; font-weight: 500; line-height: 1.6; }
+.skip-link { position: fixed; top: -100px; left: 20px; z-index: 100; padding: 10px 20px; background: var(--paper); }
+.skip-link:focus { top: 8px; }
+/* The parent container or media grid owns the width of every text block. */
+.prose { overflow-wrap: anywhere; }
+.prose h2, .prose h3 { margin-top: 36px; }
+.prose h2 { font-size: var(--heading-section); }
+.prose h3 { font-size: 23px; }
+.prose > :first-child { margin-top: 0; }
+.prose blockquote { margin: 20px 0; padding: 12px 24px; border-left: 3px solid var(--line); color: var(--muted); }
+.prose hr { margin: 36px 0; border: 0; border-top: 1px solid var(--line); }
+.prose table { border-collapse: collapse; display: block; overflow-x: auto; }
+.prose td, .prose th { padding: 10px; border-bottom: 1px solid var(--line); }
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after { transition: none !important; animation: none !important; }
+}

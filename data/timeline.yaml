@@ -1,0 +1,91 @@
+# Homepage updates, newest first. One sentence per language; ref links an entry to its site record.
+- date: 2026-12
+  en: I co-authored a *Nature Communications* study linking sub-seasonal wet–dry transitions to wildfire hotspots worldwide.
+  zh: 作为合作者在 *Nature Communications* 发表论文，揭示次季节干湿转换与全球野火热点之间的关联。
+  ref:
+    section: publications
+    id: 20261207_He_NC
+- date: 2026-12
+  en: At AGU Fall Meeting in San Francisco, I gave an oral talk on what drove the record-breaking concurrent heat extremes of 2023 and presented a poster on modeling extreme fires globally with explainable machine learning.
+  zh: 参加 AGU 秋季会议（旧金山），作 2023 年破纪录并发高温极端事件驱动因素的口头报告，并展示基于可解释机器学习的全球极端火灾建模海报。
+  ref:
+    section: presentations
+    id: 20261210_AGU
+- date: 2026-11
+  en: I published my first-author paper in *Communications Earth & Environment*, showing that peak fire energy, more than size or speed, sets apart the wildfires that become disasters.
+  zh: 以第一作者在 *Communications Earth & Environment* 发表论文，发现峰值火辐射能量比规模和蔓延速度更能区分致灾野火。
+  ref:
+    section: publications
+    id: 20261102_Yin_CEE
+- date: 2026-07
+  en: I published my first-author paper in *Communications Earth & Environment* introducing fire weather waves, persistent spells of extreme fire weather that drive extreme fires across the globe.
+  zh: 以第一作者在 *Communications Earth & Environment* 发表论文，提出“火险天气波”概念，阐明持续性极端火险天气对全球极端火灾的驱动作用。
+  ref:
+    section: publications
+    id: 20260723_Yin_CEE
+- date: 2026-06
+  en: I co-authored a *Science Advances* paper finding that 42% of burned area in the western United States occurred during or shortly after heatwaves, and co-wrote a piece on the findings for The Conversation.
+  zh: 作为合作者在 *Science Advances* 发表论文，发现美国西部 42% 的过火面积发生在热浪期间或热浪结束后不久；合作撰写的科普文章刊于 The Conversation。
+  ref:
+    section: publications
+    id: 20260617_Kalashnikov_SA
+- date: 2026-03
+  en: I received a 2026–27 Climate Fellows award from the UC Merced Earth Institute, as co-PI, to model extreme fires in California with AI.
+  zh: 获加州大学 Merced 分校地球研究所 2026—2027 年度 Climate Fellows 项目资助（共同负责人），开展基于人工智能的加州极端火灾模拟研究。
+- date: 2026-02
+  en: I published my first-author paper in *Science Advances* showing that extreme fire weather is becoming increasingly synchronous within and across regions; the work was covered by The New York Times, the Associated Press, and Vox.
+  zh: 以第一作者在 *Science Advances* 发表论文，揭示全球极端火险天气在区域内与区域间的同步性增强；研究获《纽约时报》、美联社、Vox 等媒体报道。
+  ref:
+    section: publications
+    id: 20260218_Yin_SA
+- date: 2026-02
+  en: My MSCA Postdoctoral Fellowship proposal, XFireMod, was not funded but received a Seal of Excellence.
+  zh: 玛丽·居里博士后奖学金（MSCA）申请 XFireMod 未获资助，获颁卓越印章（Seal of Excellence）。
+- date: 2026-01
+  en: I was granted a Chinese invention patent for a heatwave detection method that accounts for daytime and nighttime conditions.
+  zh: 发明专利“基于昼夜时间的高温热浪检测方法、装置以及设备”获国家知识产权局授权。
+- date: 2025-12
+  en: I presented two posters at AGU Fall Meeting in New Orleans, on the increasing synchronicity of extreme fire weather and on fire weather waves fueling extreme fires.
+  zh: 参加 AGU 秋季会议（新奥尔良），展示全球极端火险天气同步性增强与火险天气波助推极端火灾活动两项研究海报。
+  ref:
+    section: presentations
+    id: 20251218_AGU
+- date: 2025-11
+  en: I gave an Environmental Systems seminar at UC Merced on how the persistence and synchronicity of extreme fire weather bear on fire preparedness and coordination.
+  zh: 在加州大学 Merced 分校环境系统研讨会作报告，基于极端火险天气的持续性与同步性探讨野火防灾准备与协同应对。
+  ref:
+    section: presentations
+    id: 20251110_SNRI
+- date: 2025-08
+  en: I launched this website to bring together my research, publications, datasets, and talks.
+  zh: 个人学术网站上线，集中展示研究、论文、数据与学术报告。
+- date: 2025-03
+  en: I gave a lightning talk on the increasing synchronicity of global extreme fire weather at the SNRI Early Career Researcher Lightning Talks, UC Merced.
+  zh: 在加州大学 Merced 分校 SNRI 青年学者快闪报告会上介绍全球极端火险天气同步性研究。
+  ref:
+    section: presentations
+    id: 20250311_SNRI
+- date: 2025-02
+  en: I published a first-author paper in *Scientific Data* introducing CETD, the Compound Events Toolbox and Dataset.
+  zh: 以第一作者在 *Scientific Data* 发表论文，发布复合事件工具箱与数据集（CETD）。
+  ref:
+    section: publications
+    id: 20250228_Yin_SD
+- date: 2025-02
+  en: I started the WeChat account “Science of Extremes” to share research, data, and methods on wildfires and climate extremes; it now has more than 2,000 followers.
+  zh: 创办“极端科学”微信公众号，分享野火与极端气候事件的研究进展、数据与方法，现有关注者 2000 余人。
+- date: 2024-08
+  en: I joined the Earth Institute at UC Merced as a postdoctoral scientist working with John T. Abatzoglou.
+  zh: 加入加州大学 Merced 分校地球研究所，合作导师为 John T. Abatzoglou 教授，从事博士后研究。
+- date: 2024-06
+  en: I earned my PhD in Geographic Information Science from the University of Chinese Academy of Sciences, with a dissertation on detecting global compound climate events and assessing their changes and impacts.
+  zh: 获中国科学院大学地图学与地理信息系统专业博士学位，学位论文为《全球复合极端气候事件的检测、变化和影响研究》。
+- date: 2023-12
+  en: I presented CETD, the Compound Events Toolbox and Dataset, in a poster at AGU Fall Meeting in San Francisco.
+  zh: 参加 AGU 秋季会议（旧金山），以海报展示复合事件工具箱与数据集（CETD）。
+  ref:
+    section: presentations
+    id: 20231214_AGU
+- date: 2023-04
+  en: I began a visiting PhD at Columbia University's Lamont-Doherty Earth Observatory, supported by the UCAS International PhD Joint Training Program, working on climate dynamics with Mingfang Ting and Kai Kornhuber.
+  zh: 获中国科学院大学博士研究生国际合作培养计划资助，赴哥伦比亚大学 Lamont-Doherty 地球观测所联合培养，合作导师为 Mingfang Ting 教授和 Kai Kornhuber 博士，研究方向为气候动力学。

@@ -1,0 +1,18 @@
+id: 20260804_FWW
+date: '2026-08-04'
+paper_ids:
+- 20260723_Yin_CEE
+display:
+  visible: true
+  featured: false
+  home: false
+  order: 0
+  image: true
+date_precision: day
+image: media/20260804_FWW.png
+image_fit: contain
+links: []
+image_alt:
+  en: ''
+  zh: ''
+presentation_ids: []

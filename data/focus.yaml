@@ -1,0 +1,15 @@
+# Shared bilingual homepage keywords and introduction.
+en:
+  words:
+  - Climate
+  - Fire
+  - Data
+  introduction: I am a postdoctoral scientist at the University of California,
+    Merced, studying wildfires and climate extremes using hydroclimatic, data-driven, and geostatistical
+    approaches.
+zh:
+  words:
+  - 气候
+  - 野火
+  - 数据
+  introduction: 我目前在加州大学 Merced 分校进行博士后研究，主要利用水文气候分析、数据驱动和地统计方法研究野火与极端气候事件。

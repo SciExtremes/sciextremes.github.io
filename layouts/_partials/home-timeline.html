@@ -1,0 +1,43 @@
+{{/* Homepage updates: the two most recent years are open; earlier years sit behind a native disclosure. */}}
+{{ $lang := site.Language.Lang }}
+{{ $entries := hugo.Data.timeline | default slice }}
+{{ if $entries }}
+  {{ $years := slice }}{{ range $entries }}{{ $years = $years | append (int (substr .date 0 4)) }}{{ end }}
+  {{ $years = sort ($years | uniq) "value" "desc" }}
+  {{ $cutoff := sub (index $years 0) 1 }}
+  {{ $monthFormat := cond (eq $lang "zh") "1月" "Jan" }}
+  <section class="home-updates surface" aria-labelledby="updates-title">
+    <div class="container">
+      <h2 id="updates-title">{{ i18n "latestUpdates" }}</h2>
+      {{ $recent := slice }}{{ $older := slice }}
+      {{ range $years }}{{ if ge . $cutoff }}{{ $recent = $recent | append . }}{{ else }}{{ $older = $older | append . }}{{ end }}{{ end }}
+      {{ range $group := slice (dict "years" $recent "older" false) (dict "years" $older "older" true) }}
+        {{ if $group.years }}
+          {{ if $group.older }}<details class="updates-more"><summary><span class="updates-more-label">{{ i18n "showMore" }}</span><span class="updates-less-label">{{ i18n "showLess" }}</span></summary>{{ end }}
+          {{ range $year := $group.years }}
+            <section class="year-group updates-year" id="updates-{{ $year }}">
+              <h3 class="year-heading">{{ $year }}</h3>
+              {{ $months := slice }}{{ range $entries }}{{ if eq (int (substr .date 0 4)) $year }}{{ $months = $months | append .date }}{{ end }}{{ end }}
+              <ol class="updates-list">
+                {{ range $month := $months | uniq }}
+                  <li>
+                    <time class="updates-month" datetime="{{ $month }}">{{ (time.AsTime (printf "%s-01" $month)).Format $monthFormat }}</time>
+                    <div class="updates-entries">
+                      {{ range $entries }}{{ if eq .date $month }}
+                        {{ $text := index . $lang | markdownify }}
+                        {{ $page := false }}
+                        {{ with .ref }}{{ range partial "related-pages.html" (dict "section" .section "ids" (slice .id)) }}{{ $page = . }}{{ end }}{{ end }}
+                        <p>{{ if $page }}<a href="{{ $page.RelPermalink }}">{{ $text }}</a>{{ else }}{{ $text }}{{ end }}</p>
+                      {{ end }}{{ end }}
+                    </div>
+                  </li>
+                {{ end }}
+              </ol>
+            </section>
+          {{ end }}
+          {{ if $group.older }}</details>{{ end }}
+        {{ end }}
+      {{ end }}
+    </div>
+  </section>
+{{ end }}

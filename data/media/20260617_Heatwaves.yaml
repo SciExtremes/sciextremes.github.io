@@ -1,0 +1,18 @@
+id: 20260617_Heatwaves
+date: '2026-06-17'
+paper_ids:
+- 20260617_Kalashnikov_SA
+display:
+  visible: true
+  featured: false
+  home: false
+  order: 0
+  image: true
+date_precision: day
+image: media/20260617_Heatwaves.png
+image_fit: contain
+links: []
+image_alt:
+  en: ''
+  zh: ''
+presentation_ids: []

@@ -1,0 +1,11 @@
+{{/* A media story lists the outlets that covered its papers. */}}
+{{ $reports := slice }}
+{{ range .record.paper_ids }}
+  {{ $paper := index hugo.Data.publications . }}
+  {{ if and $paper $paper.display.visible $paper.display.media }}{{ with index hugo.Data.coverage . }}{{ $reports = $reports | append . }}{{ end }}{{ end }}
+{{ end }}
+{{ with $reports }}
+    <div class="story-coverage">
+    <p class="story-outlets"><span class="muted">{{ i18n "mediaCoverage" }}{{ i18n "colon" }}</span>{{ range $i, $r := . }}{{ if $i }}<span class="outlet-sep" aria-hidden="true"> · </span>{{ end }}<a href="{{ $r.url }}">{{ $r.outlet }}</a>{{ end }}</p>
+  </div>
+{{ end }}
